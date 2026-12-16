@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURA X | Dashboard</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dash-body">
+<nav class="dash-nav">
+<a class="logo" href="/">AURA <span>X</span></a>
+<div>
+<a class="back-link" href="/">Home</a>
+<a class="back-link" href="{{ url_for('logout') }}">Logout</a>
+</div>
+</nav>
+
+<main class="dashboard">
+<div class="dash-heading">
+<p class="tag">NO LIMIT DEVS • CONTROL CENTER</p>
+<h1>AURA X <span>DASHBOARD</span></h1>
+<p>Manage your Discord community from one place.</p>
+</div>
+
+<div class="server-box">
+<div class="server-icon">A</div>
+<div>
+<h2>Welcome, {{ user.username }}</h2>
+<p>Discord account connected successfully.</p>
+</div>
+<span class="status">CONNECTED</span>
+</div>
+
+<h2 class="section-title">YOUR DISCORD SERVERS</h2>
+<div class="management-grid">
+{% for guild in guilds %}
+<a class="manage-card" href="{{ url_for('select_server', guild_id=guild.id) }}">
+<span>🌐</span>
+<h3>{{ guild.name }}</h3>
+<p>{% if guild.owner %}Owner{% else %}Member{% endif %}</p>
+</a>
+{% else %}
+<p>No Discord servers were found.</p>
+{% endfor %}
+</div>
+
+<h2 class="section-title">MANAGEMENT</h2>
+<div class="management-grid">
+<a class="manage-card" href="#moderation"><span>🛡️</span><h3>Moderation</h3><p>Manage server protection.</p></a>
+<a class="manage-card" href="#tickets"><span>🎫</span><h3>Ticket System</h3><p>Configure support tickets.</p></a>
+<a class="manage-card" href="#welcome"><span>👋</span><h3>Welcome</h3><p>Customize welcome messages.</p></a>
+<a class="manage-card" href="#music"><span>🎵</span><h3>Music</h3><p>Manage music settings.</p></a>
+<a class="manage-card" href="#giveaways"><span>🎉</span><h3>Giveaways</h3><p>Manage server giveaways.</p></a>
+<a class="manage-card" href="#levels"><span>⭐</span><h3>Level System</h3><p>Configure member levels.</p></a>
+</div>
+
+<div class="connect-note">
+<h3>Discord account connected</h3>
+<p>Select a server above to continue. Management settings will be connected in the next stages.</p>
+</div>
+</main>
+<footer>© 2026 AURA X • NO LIMIT DEVS</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#090812;color:white;font-family:Arial,sans-serif}
+nav{height:75px;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#100d20}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span,h1 span{color:#9870ff}
+nav a{color:#ddd;text-decoration:none}
+header{text-align:center;padding:110px 20px 120px;background:radial-gradient(ellipse at top,#30205c,#090812 70%)}
+.tag{color:#ad91ff;letter-spacing:3px;font-size:12px}
+h1{font-size:clamp(42px,9vw,75px);margin:25px 0;line-height:1.1}
+header p{color:#aaa;line-height:1.8;margin-bottom:35px}
+.btn{display:inline-block;background:#8055ed;color:white;padding:15px 30px;border-radius:9px;text-decoration:none;font-weight:bold}
+section{padding:65px 7%;text-align:center}
+h2{margin-bottom:35px;letter-spacing:2px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#151124;border:1px solid #30234c;padding:30px 15px;border-radius:15px}
+.card h3{margin-bottom:12px}
+.card p{color:#aaa;font-size:14px}
+footer{text-align:center;padding:30px;color:#888;border-top:1px solid #292238}
+
+/* AURA X DASHBOARD */
+.dash-body{min-height:100vh;background:#090812}
+.dash-nav{height:75px;padding:15px 7%;display:flex;justify-content:space-between;align-items:center;background:#100d20;border-bottom:1px solid #30234c}
+.dash-nav a{text-decoration:none}
+.back-link{color:#c8b9ff}
+.dashboard{max-width:1100px;margin:auto;padding:45px 6%}
+.dash-heading{text-align:center;margin:20px 0 40px}
+.dash-heading h1{font-size:clamp(30px,7vw,48px);margin:18px 0}
+.dash-heading h1 span{color:#9870ff}
+.dash-heading>p:last-child{color:#aaa}
+.server-box{display:flex;align-items:center;gap:15px;background:#151124;border:1px solid #392957;border-radius:15px;padding:20px;margin-bottom:40px}
+.server-icon{width:52px;height:52px;border-radius:13px;background:#8055ed;display:grid;place-items:center;font-size:25px;font-weight:bold}
+.server-box h2{margin:0 0 7px}
+.server-box p,.stat-card small{color:#aaa;font-size:13px}
+.status{margin-left:auto;color:#c4aaff;font-size:10px;font-weight:bold;letter-spacing:1px}
+.section-title{font-size:17px;letter-spacing:2px;margin:35px 0 18px}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:15px}
+.stat-card,.manage-card{background:#151124;border:1px solid #30234c;border-radius:14px;padding:22px}
+.stat-card>span,.manage-card>span{font-size:25px}
+.stat-card h3{font-size:14px;margin:12px 0}
+.stat-card strong{display:block;font-size:28px;margin-bottom:7px}
+.management-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.manage-card{display:block;text-decoration:none;color:white;transition:.2s}
+.manage-card:hover{border-color:#9870ff;transform:translateY(-3px)}
+.manage-card h3{margin:13px 0 8px}
+.manage-card p{color:#aaa;font-size:13px}
+.connect-note{margin-top:35px;padding:22px;border:1px solid #49336d;background:#171128;border-radius:14px}
+.connect-note h3{color:#b99cff;margin-bottom:10px}
+.connect-note p{color:#aaa;font-size:14px;line-height:1.7}
+@media(max-width:500px){.dashboard{padding:30px 5%}.server-box{flex-wrap:wrap}.status{width:100%;margin-left:67px}.stats-grid{grid-template-columns:1fr 1fr}.stat-card{padding:15px}.management-grid{grid-template-columns:1fr 1fr}.manage-card{padding:16px}}
+.btn + .btn { margin-top: 16px; }
